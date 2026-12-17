@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ТЖБ №2 · Геометрия · 9Ә — мұғалімге арналған нұсқа</title>
+<style>
+  :root{--ink:#1b2430;--muted:#5b6675;--line:#d6dbe3;--soft:#f4f6f9;--navy:#1f3a68;--ok:#2e6b3f;--okbg:#e6f2e9}
+  *{box-sizing:border-box}
+  body{margin:0;background:#eef1f5;color:var(--ink);font-family:"Times New Roman",Georgia,serif;font-size:18px;line-height:1.5}
+  .wrap{max-width:900px;margin:0 auto;padding:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px 24px;margin-bottom:16px}
+  h1,h2,h3{margin:0}
+  .center{text-align:center}
+  .kind{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  h1{font-size:26px;margin:6px 0 2px}
+  .topic{font-size:20px;font-style:italic}
+  .meta{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:14px 0 0;font-size:17px}
+  .ru{font-style:italic;color:#4a5566;font-size:16px;margin-top:4px}
+  h2.sec{font-size:21px;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  table{width:100%;border-collapse:collapse;font-size:16px}
+  th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top}
+  th{background:var(--soft);text-align:center}
+  td.c{text-align:center}
+  .tabs{display:flex;gap:8px;position:sticky;top:0;z-index:5;background:#eef1f5;padding:8px 0}
+  .tabs button{font:inherit;font-size:17px;flex:1;padding:9px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:4px;cursor:pointer}
+  .tabs button.on{background:var(--navy);color:#fff;font-weight:700}
+  .tabs button.pr{flex:0 0 auto;padding:9px 14px}
+  .qhead{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:10px}
+  .qhead h3{font-size:20px}
+  .qhead .pts{font-size:15px;color:var(--muted)}
+  .fig{display:block;max-width:100%;height:auto;margin:8px auto}
+  .figbox{border:1px solid var(--line);border-radius:4px;padding:4px;margin:10px 0}
+  .opts{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+  .opt{border:1px solid #c7ced8;border-radius:4px;padding:7px 12px}
+  .opt.ok{border-color:var(--ok);background:var(--okbg);font-weight:700}
+  .opt.ok::after{content:"  ✓";color:var(--ok)}
+  .block{margin-top:12px}
+  .block .t{font-weight:700;color:var(--navy);margin-bottom:4px}
+  .sol{background:var(--soft);border-left:3px solid var(--navy);padding:8px 12px;border-radius:0 4px 4px 0}
+  .sol p{margin:4px 0}
+  .ans{background:var(--okbg);border:1px solid #b9dcc3;border-radius:4px;padding:8px 12px;font-weight:700;color:var(--ok)}
+  .vec{position:relative;display:inline-block;font-style:italic;font-weight:700}
+  .vec::after{content:"→";position:absolute;left:0;right:0;top:-.72em;font-size:.7em;text-align:center;font-style:normal}
+  .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.85em;line-height:1.1}
+  .frac span:first-child{border-bottom:1px solid currentColor;padding:0 2px}
+  .note{font-size:16px}
+  .note ul{margin:6px 0;padding-left:20px}
+  .vtitle{display:none}
+  @media (max-width:560px){body{font-size:17px}.card{padding:14px}table{font-size:14px}}
+  @media print{
+    body{background:#fff;font-size:13pt}
+    .tabs{display:none}
+    .card{border:none;padding:0 0 10px;page-break-inside:avoid}
+    .variant{display:block!important}
+    .variant + .variant{page-break-before:always}
+    .vtitle{display:block;font-size:20px;text-align:center;margin:10px 0}
+    .task{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="card">
+  <div class="center">
+    <div class="kind">Тоқсандық жиынтық бағалау №2 · ІІ тоқсан · Мұғалімге арналған нұсқа</div>
+    <h1>Тапсырмалардың шешуі, жауаптары және бағалау критерийлері</h1>
+    <div class="topic">«Жазықтықтағы түрлендірулер»</div>
+    <div class="ru">Решения, ответы и критерии оценивания — версия для учителя</div>
+  </div>
+  <div class="meta">
+    <b>Пән:</b><span>Геометрия</span>
+    <b>Сынып:</b><span>9Ә</span>
+    <b>Уақыты:</b><span>40 минут</span>
+    <b>Максимал балл:</b><span>20</span>
+    <b>Мұғалім:</b><span>математика пәнінің мұғалімі – Кунгозин Даулет Багдашұлы</span>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="sec">Бағалау критерийлері мен оқу мақсаттары</h2>
+  <table>
+    <tr><th>Бағалау критерийі</th><th>Оқу мақсаты</th><th>Тапсырма №</th><th>Балл</th></tr>
+    <tr><td>Қозғалыстың түрлерін, композициясын және қасиеттерін біледі</td><td class="c">9.1.4.8</td><td class="c">1, 3</td><td class="c">3</td></tr>
+    <tr><td>Симметрия, параллель көшіру және бұру кезінде фигуралардың бейнелерін салады</td><td class="c">9.1.4.9</td><td class="c">2, 4</td><td class="c">3</td></tr>
+    <tr><td>Жазықтықта түрлендіруді қолданып есептер шығарады</td><td class="c">9.1.4.10</td><td class="c">5</td><td class="c">2</td></tr>
+    <tr><td>Гомотетияның анықтамасын және қасиеттерін біледі; гомотетия кезінде фигуралардың бейнелерін салады</td><td class="c">9.1.4.11, 9.1.4.12</td><td class="c">6, 7</td><td class="c">3</td></tr>
+    <tr><td>Ұқсас фигуралардың анықтамасын және қасиеттерін біледі</td><td class="c">9.1.4.13</td><td class="c">8</td><td class="c">1</td></tr>
+    <tr><td>Үшбұрыштар ұқсастығының белгілерін біледі және қолданады</td><td class="c">9.1.4.14</td><td class="c">9</td><td class="c">2</td></tr>
+    <tr><td>Тікбұрышты үшбұрыштардың ұқсастығын біледі және қолданады</td><td class="c">9.1.4.15</td><td class="c">10</td><td class="c">2</td></tr>
+    <tr><td>Үшбұрыш биссектрисасының қасиетін біледі және қолданады</td><td class="c">9.1.4.16</td><td class="c">11</td><td class="c">2</td></tr>
+    <tr><td>Ұқсас фигуралардың аудандары мен ұқсастық коэффициенті арасындағы тәуелділікті біледі</td><td class="c">9.1.4.17</td><td class="c">12</td><td class="c">2</td></tr>
+    <tr><th colspan="3" style="text-align:right">Барлығы:</th><th>20</th></tr>
+  </table>
+  <div class="note" style="margin-top:12px">
+    <b>Тексеру ережелері:</b>
+    <ul>
+      <li>Таңдау тапсырмалары (1, 4, 6) – дұрыс жауапқа 1 балл.</li>
+      <li>Координаталық жауапта нүкте <b>екі координатасы да</b> дұрыс болғанда ғана 1 балл қойылады.</li>
+      <li>Сандық жауап бөлшек (15/2), ондық бөлшек (7,5 не 7.5) түрінде қабылданады.</li>
+      <li>Тест кезінде бетті жиыстырған әр жағдай үшін 1 балл шегеріледі (балл 0-ден төмен түспейді).</li>
+    </ul>
+    <div class="ru">Координаты засчитываются только при обеих верных; ответ принимается в виде обыкновенной или десятичной дроби; за каждое сворачивание вкладки −1 балл.</div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 class="sec">Жауаптар кілті</h2>
+  <div id="keyTable"></div>
+</div>
+
+<div class="card">
+  <h2 class="sec">Баллды бағаға ауыстыру шкаласы</h2>
+  <table>
+    <tr><th>Балл</th><th>Пайыз</th><th>Баға</th></tr>
+    <tr><td class="c">0 – 7</td><td class="c">0 – 39%</td><td class="c">«2»</td></tr>
+    <tr><td class="c">8 – 12</td><td class="c">40 – 64%</td><td class="c">«3»</td></tr>
+    <tr><td class="c">13 – 16</td><td class="c">65 – 84%</td><td class="c">«4»</td></tr>
+    <tr><td class="c">17 – 20</td><td class="c">85 – 100%</td><td class="c">«5»</td></tr>
+  </table>
+</div>
+
+<div class="tabs">
+  <button data-v="1" class="on">1-нұсқа</button>
+  <button data-v="2">2-нұсқа</button>
+  <button class="pr" onclick="window.print()">Басып шығару</button>
+</div>
+<div id="v1" class="variant"></div>
+<div id="v2" class="variant" style="display:none"></div>
+
+</div>
+<script>
+/* ================== SVG КӨМЕКШІЛЕРІ ================== */
+const NAVY = '#1f3a68', GRID = '#dde2ea', AX = '#333';
+function T(x, y, s, o = {}) {
+  return `<text x="${x}" y="${y}" font-family="Times New Roman,serif" font-size="${o.fs || 15}" ${o.it ? 'font-style="italic"' : ''} ${o.b ? 'font-weight="700"' : ''} text-anchor="${o.a || 'middle'}" fill="${o.c || '#111'}">${s}</text>`;
+}
+function L(p, q, o = {}) {
+  return `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${o.c || NAVY}" stroke-width="${o.w || 2}" ${o.d ? 'stroke-dasharray="5 4"' : ''}/>`;
+}
+function Dot(p, c = NAVY) { return `<circle cx="${p[0]}" cy="${p[1]}" r="3.2" fill="${c}"/>`; }
+function centroid(pts) { return [pts.reduce((s, p) => s + p[0], 0) / pts.length, pts.reduce((s, p) => s + p[1], 0) / pts.length]; }
+function away(p, c, d) { const vx = p[0] - c[0], vy = p[1] - c[1], l = Math.hypot(vx, vy) || 1; return [p[0] + vx / l * d, p[1] + vy / l * d + 5]; }
+function lerp(p, q, t) { return [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t]; }
+function sideLabel(p, q, c, txt, d = 14) {
+  const m = lerp(p, q, .5); let nx = -(q[1] - p[1]), ny = q[0] - p[0]; const l = Math.hypot(nx, ny);
+  nx /= l; ny /= l; if ((m[0] - c[0]) * nx + (m[1] - c[1]) * ny < 0) { nx = -nx; ny = -ny; }
+  return T(m[0] + nx * d, m[1] + ny * d + 5, txt, { fs: 14 });
+}
+function arc(P, Q1, Q2, r) {
+  const a1 = Math.atan2(Q1[1] - P[1], Q1[0] - P[0]), a2 = Math.atan2(Q2[1] - P[1], Q2[0] - P[0]);
+  let d = a2 - a1; while (d < 0) d += 2 * Math.PI; const sweep = d < Math.PI ? 1 : 0;
+  const s = [P[0] + r * Math.cos(a1), P[1] + r * Math.sin(a1)], e = [P[0] + r * Math.cos(a2), P[1] + r * Math.sin(a2)];
+  return `<path d="M${s[0]},${s[1]} A${r},${r} 0 0 ${sweep} ${e[0]},${e[1]}" fill="none" stroke="#444" stroke-width="1.3"/>`;
+}
+
+// Координаталық тор
+function coordGrid(o) {
+  const c = o.cell || 24, mn = o.min, mx = o.max, pad = 22, n = mx - mn, W = n * c + pad * 2;
+  const X = x => pad + (x - mn) * c, Y = y => pad + (mx - y) * c;
+  let s = `<svg class="fig" viewBox="0 0 ${W} ${W}" width="${Math.min(W, 380)}" xmlns="http://www.w3.org/2000/svg">`;
+  for (let i = mn; i <= mx; i++) { s += L([X(i), Y(mn)], [X(i), Y(mx)], { c: GRID, w: 1 }); s += L([X(mn), Y(i)], [X(mx), Y(i)], { c: GRID, w: 1 }); }
+  s += L([X(mn), Y(0)], [X(mx) + 8, Y(0)], { c: AX, w: 1.4 }) + L([X(0), Y(mn) + 0], [X(0), Y(mx) - 8], { c: AX, w: 1.4 });
+  s += `<polygon points="${X(mx) + 10},${Y(0)} ${X(mx) + 2},${Y(0) - 4} ${X(mx) + 2},${Y(0) + 4}" fill="${AX}"/>`;
+  s += `<polygon points="${X(0)},${Y(mx) - 10} ${X(0) - 4},${Y(mx) - 2} ${X(0) + 4},${Y(mx) - 2}" fill="${AX}"/>`;
+  s += T(X(mx) + 4, Y(0) + 18, 'x', { it: 1 }) + T(X(0) + 12, Y(mx) - 4, 'y', { it: 1 }) + T(X(0) - 8, Y(0) + 15, 'O', { fs: 13, it: 1 });
+  for (let i = mn; i <= mx; i++) { if (i === 0) continue; s += T(X(i), Y(0) + 14, i, { fs: 10, c: '#666' }); s += T(X(0) - 9, Y(i) + 4, i, { fs: 10, c: '#666' }); }
+  (o.shapes || []).forEach(sh => {
+    const P = sh.pts.map(p => [X(p[0]), Y(p[1])]), C = centroid(P);
+    s += `<polygon points="${P.map(p => p.join(',')).join(' ')}" fill="rgba(31,58,104,.08)" stroke="${NAVY}" stroke-width="2"/>`;
+    P.forEach((p, i) => { s += Dot(p); const q = away(p, C, 13); s += T(q[0], q[1], sh.names[i], { it: 1, b: 1 }); });
+  });
+  (o.points || []).forEach(pt => { const p = [X(pt.x), Y(pt.y)]; s += Dot(p); s += T(p[0] + (pt.dx || 10), p[1] + (pt.dy || -8), pt.name, { it: 1, b: 1 }); });
+  return s + '</svg>';
+}
+
+// Гомотетия суреті
+function figHomothety(k) {
+  let O, A, B;
+  if (k > 0) { O = [305, 195]; A = [O[0] - 48, O[1] - 20]; B = [O[0] - 26, O[1] - 52]; }
+  else { O = [165, 110]; A = [O[0] - 55, O[1] - 25]; B = [O[0] - 25, O[1] - 52]; }
+  const f = k > 0 ? 2.8 : -1.6;
+  const A1 = [O[0] + f * (A[0] - O[0]), O[1] + f * (A[1] - O[1])], B1 = [O[0] + f * (B[0] - O[0]), O[1] + f * (B[1] - O[1])];
+  let s = `<svg class="fig" viewBox="0 0 340 220" width="340" xmlns="http://www.w3.org/2000/svg">`;
+  s += L(A, A1, { c: '#777', w: 1.2, d: 1 }) + L(B, B1, { c: '#777', w: 1.2, d: 1 }) + L(O, A1, { c: '#777', w: 1.2, d: 1 }) + L(O, B1, { c: '#777', w: 1.2, d: 1 });
+  s += L(A, B) + L(A1, B1, { w: 2.4 });
+  [O, A, B, A1, B1].forEach(p => s += Dot(p));
+  s += k > 0 ? T(O[0] + 12, O[1] + 16, 'O', { it: 1, b: 1 }) : T(O[0] + 4, O[1] - 10, 'O', { it: 1, b: 1 });
+  s += T(A[0] - 12, A[1] + 14, 'A', { it: 1, b: 1 }) + T(B[0] + 12, B[1] - 4, 'B', { it: 1, b: 1 });
+  if (k > 0) s += T(A1[0] - 14, A1[1] + 4, "A′", { it: 1, b: 1 }) + T(B1[0] + 14, B1[1] + 4, "B′", { it: 1, b: 1 });
+  else s += T(A1[0] + 16, A1[1] + 6, "A′", { it: 1, b: 1 }) + T(B1[0] - 6, B1[1] + 18, "B′", { it: 1, b: 1 });
+  s += T(20, 24, `k = ${String(k).replace('-', '−')}`, { a: 'start', it: 1 });
+  return s + '</svg>';
+}
+
+// Екі ұқсас үшбұрыш
+function figSimilar(o) {
+  const base = [[0.32, -0.82], [0, 0], [1, 0]]; // жоғарғы, сол-төменгі, оң-төменгі
+  const y0 = 30 + Math.max(o.s1, o.s2) * 0.82 + 10, x1 = 30, x2 = x1 + o.s1 + 50;
+  const W = x2 + o.s2 + 30, H = y0 + 30;
+  const tri = (x, s) => base.map(p => [x + p[0] * s, y0 + p[1] * s]);
+  let s = `<svg class="fig" viewBox="0 0 ${W} ${H}" width="${Math.min(W, 420)}" xmlns="http://www.w3.org/2000/svg">`;
+  [[tri(x1, o.s1), o.n1, o.l1], [tri(x2, o.s2), o.n2, o.l2]].forEach(([P, N, Ls]) => {
+    const C = centroid(P);
+    s += `<polygon points="${P.map(p => p.join(',')).join(' ')}" fill="rgba(31,58,104,.06)" stroke="${NAVY}" stroke-width="2"/>`;
+    P.forEach((p, i) => { const q = away(p, C, 14); s += T(q[0], q[1], N[i], { it: 1, b: 1 }); });
+    const idx = { 'AB': [0, 1], 'BC': [1, 2], 'AC': [0, 2] };
+    Object.keys(Ls).forEach(k => { const [i, j] = idx[k]; s += sideLabel(P[i], P[j], C, Ls[k]); });
+  });
+  return s + '</svg>';
+}
+
+// DE ∥ AC
+function figParallel(p) {
+  const B = [170, 25], A = [30, 205], C = [310, 205], t = p.BD / (p.BD + p.DA);
+  const D = lerp(B, A, t), E = lerp(B, C, t), G = centroid([A, B, C]);
+  let s = `<svg class="fig" viewBox="0 0 340 235" width="340" xmlns="http://www.w3.org/2000/svg">`;
+  s += `<polygon points="${A} ${B} ${C}" fill="rgba(31,58,104,.06)" stroke="${NAVY}" stroke-width="2"/>`;
+  s += L(D, E, { w: 2 });
+  [A, B, C, D, E].forEach(q => s += Dot(q));
+  s += T(A[0] - 10, A[1] + 16, 'A', { it: 1, b: 1 }) + T(B[0], B[1] - 8, 'B', { it: 1, b: 1 }) + T(C[0] + 10, C[1] + 16, 'C', { it: 1, b: 1 });
+  s += T(D[0] - 14, D[1] + 4, 'D', { it: 1, b: 1 }) + T(E[0] + 14, E[1] + 4, 'E', { it: 1, b: 1 });
+  s += sideLabel(B, D, G, p.BD, 16) + sideLabel(D, A, G, p.DA, 16) + sideLabel(B, E, G, p.BE, 16);
+  s += T((D[0] + E[0]) / 2, D[1] - 7, p.DE, { fs: 14 });
+  s += T((A[0] + C[0]) / 2, A[1] + 20, '?', { fs: 15 });
+  return s + '</svg>';
+}
+
+// Тікбұрышты үшбұрыштағы биіктік
+function figRight(p) {
+  const A = [20, 210], B = [320, 210], H = [128, 210], C = [128, 66];
+  let s = `<svg class="fig" viewBox="0 0 340 240" width="340" xmlns="http://www.w3.org/2000/svg">`;
+  s += `<polygon points="${A} ${B} ${C}" fill="rgba(31,58,104,.06)" stroke="${NAVY}" stroke-width="2"/>`;
+  s += L(C, H, { w: 1.8 });
+  const u1 = [-.6, .8], u2 = [.8, .6], r = 12;
+  s += `<polyline points="${C[0] + r * u1[0]},${C[1] + r * u1[1]} ${C[0] + r * u1[0] + r * u2[0]},${C[1] + r * u1[1] + r * u2[1]} ${C[0] + r * u2[0]},${C[1] + r * u2[1]}" fill="none" stroke="#444" stroke-width="1.3"/>`;
+  s += `<polyline points="${H[0]},${H[1] - 10} ${H[0] + 10},${H[1] - 10} ${H[0] + 10},${H[1]}" fill="none" stroke="#444" stroke-width="1.3"/>`;
+  [A, B, C, H].forEach(q => s += Dot(q));
+  s += T(A[0] - 6, A[1] + 18, 'A', { it: 1, b: 1 }) + T(B[0] + 4, B[1] + 18, 'B', { it: 1, b: 1 }) + T(C[0], C[1] - 9, 'C', { it: 1, b: 1 }) + T(H[0], H[1] + 18, 'H', { it: 1, b: 1 });
+  s += T((A[0] + H[0]) / 2, A[1] - 6, p.AH, { fs: 14 }) + T((H[0] + B[0]) / 2, A[1] - 6, p.HB, { fs: 14 });
+  return s + '</svg>';
+}
+
+// Биссектриса
+function figBisector(p) {
+  const A = [125, 30], B = [25, 205], C = [315, 205];
+  const D = lerp(B, C, p.ab / (p.ab + p.ac)), G = centroid([A, B, C]);
+  let s = `<svg class="fig" viewBox="0 0 340 235" width="340" xmlns="http://www.w3.org/2000/svg">`;
+  s += `<polygon points="${A} ${B} ${C}" fill="rgba(31,58,104,.06)" stroke="${NAVY}" stroke-width="2"/>`;
+  s += L(A, D, { w: 1.8 });
+  s += arc(A, B, D, 26) + arc(A, D, C, 30);
+  [A, B, C, D].forEach(q => s += Dot(q));
+  s += T(A[0], A[1] - 9, 'A', { it: 1, b: 1 }) + T(B[0] - 8, B[1] + 17, 'B', { it: 1, b: 1 }) + T(C[0] + 8, C[1] + 17, 'C', { it: 1, b: 1 }) + T(D[0], D[1] + 18, 'D', { it: 1, b: 1 });
+  s += sideLabel(A, B, G, p.AB, 18) + sideLabel(A, C, G, p.AC, 18);
+  return s + '</svg>';
+}
+
+/* ================== ТАПСЫРМАЛАР ================== */
+// type: 'mc' – бір жауапты таңдау; 'num' – сандық жауап (fields: {label, parts:[атаулар], ans:[мәндер], pts})
+const XY = ['x =', 'y ='];
+const VARIANTS = {
+  1: [
+    { obj: '9.1.4.8', pts: 1, type: 'mc',
+      text: 'Төмендегі түрлендірулердің қайсысы <b>қозғалыс болып табылмайды</b>?',
+      options: ['Параллель көшіру', 'Нүктені центр етіп бұру', '<i>k</i> = 2 болатын гомотетия', 'Осьтік симметрия'], correct: 2 },
+    { obj: '9.1.4.9', pts: 2, type: 'num',
+      text: '<i>ABC</i> үшбұрышының төбелері: <i>A</i>(1; 2), <i>B</i>(4; 2), <i>C</i>(2; 5). <i>Ox</i> осіне қатысты симметрия кезінде үшбұрыш <i>A′B′C′</i> үшбұрышына өтеді. <i>A′</i> және <i>C′</i> нүктелерінің координаталарын табыңыз.',
+      svg: () => coordGrid({ min: -6, max: 6, cell: 24, shapes: [{ pts: [[1, 2], [4, 2], [2, 5]], names: ['A', 'B', 'C'] }] }),
+      fields: [{ label: "A′(x; y)", parts: XY, ans: [1, -2], pts: 1 }, { label: "C′(x; y)", parts: XY, ans: [2, -5], pts: 1 }] },
+    { obj: '9.1.4.8; 9.1.4.9', pts: 2, type: 'num',
+      text: '<i>M</i>(4; −1) нүктесін алдымен <span class="vec">a</span>(−3; 2) векторына параллель көшіріп, <i>M′</i> нүктесін алды. Содан кейін <i>M′</i> нүктесін координаталар басына қатысты центрлік симметриямен түрлендіріп, <i>M″</i> нүктесін алды. <i>M′</i> және <i>M″</i> нүктелерінің координаталарын табыңыз.',
+      fields: [{ label: "M′(x; y)", parts: XY, ans: [1, 1], pts: 1 }, { label: "M″(x; y)", parts: XY, ans: [-1, -1], pts: 1 }] },
+    { obj: '9.1.4.9', pts: 1, type: 'mc',
+      text: '<i>A</i>(3; 0) нүктесін координаталар басы <i>O</i>-ны центр етіп, сағат тіліне <b>қарсы</b> бағытта 90°-қа бұрғанда қандай нүкте шығады?',
+      svg: () => coordGrid({ min: -5, max: 5, cell: 24, points: [{ x: 3, y: 0, name: 'A', dy: -8 }] }),
+      options: ['(0; −3)', '(0; 3)', '(−3; 0)', '(3; 3)'], correct: 1 },
+    { obj: '9.1.4.10', pts: 2, type: 'num',
+      text: '(<i>x</i> − 2)² + (<i>y</i> + 1)² = 9 шеңбері <span class="vec">a</span>(−3; 4) векторына параллель көшірілді. Шыққан шеңбердің центрінің координаталарын және радиусын табыңыз.',
+      fields: [{ label: 'Центрі (x; y)', parts: XY, ans: [-1, 3], pts: 1 }, { label: 'Радиусы R', parts: ['R ='], ans: [3], pts: 1 }] },
+    { obj: '9.1.4.11', pts: 1, type: 'mc',
+      text: 'Центрі координаталар басында, коэффициенті <i>k</i> = −2 болатын гомотетия кезінде <i>A</i>(1; 3) нүктесі қандай нүктеге өтеді?',
+      options: ['(2; 6)', '(−0,5; −1,5)', '(−2; −6)', '(−1; −3)'], correct: 2 },
+    { obj: '9.1.4.11; 9.1.4.12', pts: 2, type: 'num',
+      text: 'а) Ұзындығы <i>AB</i> = 5 см кесінді <i>O</i> центрлі, <i>k</i> = 3 гомотетия кезінде <i>A′B′</i> кесіндісіне өтті. <i>A′B′</i> ұзындығын табыңыз.<br>ә) Периметрі 12 см үшбұрыш <i>k</i> = −<span class="frac"><span>1</span><span>2</span></span> гомотетиямен түрлендірілді. Шыққан үшбұрыштың периметрін табыңыз.',
+      svg: () => figHomothety(3),
+      fields: [{ label: "а) A′B′ (см)", parts: [''], ans: [15], pts: 1 }, { label: 'ә) Периметрі (см)', parts: [''], ans: [6], pts: 1 }] },
+    { obj: '9.1.4.13', pts: 1, type: 'num',
+      text: '△<i>ABC</i> ∼ △<i>MNK</i>, мұндағы <i>AB</i> = 6 см, <i>BC</i> = 8 см, <i>MN</i> = 9 см. <i>NK</i> қабырғасын табыңыз.',
+      svg: () => figSimilar({ s1: 110, s2: 165, n1: ['A', 'B', 'C'], n2: ['M', 'N', 'K'], l1: { AB: '6', BC: '8' }, l2: { AB: '9', BC: '?' } }),
+      fields: [{ label: 'NK (см)', parts: [''], ans: [12], pts: 1 }] },
+    { obj: '9.1.4.14', pts: 2, type: 'num',
+      text: '<i>ABC</i> үшбұрышында <i>DE</i> ∥ <i>AC</i>, <i>D</i> ∈ <i>AB</i>, <i>E</i> ∈ <i>BC</i>. <i>BD</i> = 4 см, <i>DA</i> = 2 см, <i>DE</i> = 6 см, <i>BE</i> = 5 см.<br>а) <i>AC</i> қабырғасын табыңыз; ә) <i>BC</i> қабырғасын табыңыз.',
+      svg: () => figParallel({ BD: 4, DA: 2, DE: 6, BE: 5 }),
+      fields: [{ label: 'а) AC (см)', parts: [''], ans: [9], pts: 1 }, { label: 'ә) BC (см)', parts: [''], ans: [7.5], pts: 1 }] },
+    { obj: '9.1.4.15', pts: 2, type: 'num',
+      text: '<i>ABC</i> тікбұрышты үшбұрышында ∠<i>C</i> = 90°, <i>CH</i> – гипотенузаға түсірілген биіктік. <i>AH</i> = 9 см, <i>HB</i> = 16 см.<br>а) <i>CH</i> биіктігін табыңыз; ә) <i>AC</i> катетін табыңыз.',
+      svg: () => figRight({ AH: 9, HB: 16 }),
+      fields: [{ label: 'а) CH (см)', parts: [''], ans: [12], pts: 1 }, { label: 'ә) AC (см)', parts: [''], ans: [15], pts: 1 }] },
+    { obj: '9.1.4.16', pts: 2, type: 'num',
+      text: '<i>ABC</i> үшбұрышында <i>AD</i> – биссектриса. <i>AB</i> = 12 см, <i>AC</i> = 8 см, <i>BC</i> = 15 см. <i>BD</i> және <i>DC</i> кесінділерін табыңыз.',
+      svg: () => figBisector({ ab: 12, ac: 8, AB: '12', AC: '8' }),
+      fields: [{ label: 'BD (см)', parts: [''], ans: [9], pts: 1 }, { label: 'DC (см)', parts: [''], ans: [6], pts: 1 }] },
+    { obj: '9.1.4.17', pts: 2, type: 'num',
+      text: 'а) △<i>ABC</i> ∼ △<i>A</i>₁<i>B</i>₁<i>C</i>₁, <i>AB</i> : <i>A</i>₁<i>B</i>₁ = 2 : 3, ал <i>S</i><sub>ABC</sub> = 20 см². △<i>A</i>₁<i>B</i>₁<i>C</i>₁ ауданын табыңыз.<br>ә) Екі ұқсас үшбұрыштың аудандары 25 см² және 49 см². Кіші үшбұрыштың периметрі 20 см. Үлкен үшбұрыштың периметрін табыңыз.',
+      fields: [{ label: 'а) S (см²)', parts: [''], ans: [45], pts: 1 }, { label: 'ә) P (см)', parts: [''], ans: [28], pts: 1 }] }
+  ],
+  2: [
+    { obj: '9.1.4.8', pts: 1, type: 'mc',
+      text: 'Қозғалыстың негізгі қасиетін көрсетіңіз.',
+      options: ['Кесінділердің ұзындығын 2 есе арттырады', 'Нүктелер арасындағы қашықтықты сақтайды', 'Бұрыштардың шамасын өзгертеді', 'Түзуді шеңберге бейнелейді'], correct: 1 },
+    { obj: '9.1.4.9', pts: 2, type: 'num',
+      text: '<i>ABC</i> үшбұрышының төбелері: <i>A</i>(−3; 1), <i>B</i>(−1; 4), <i>C</i>(−4; 3). <i>Oy</i> осіне қатысты симметрия кезінде үшбұрыш <i>A′B′C′</i> үшбұрышына өтеді. <i>A′</i> және <i>C′</i> нүктелерінің координаталарын табыңыз.',
+      svg: () => coordGrid({ min: -6, max: 6, cell: 24, shapes: [{ pts: [[-3, 1], [-1, 4], [-4, 3]], names: ['A', 'B', 'C'] }] }),
+      fields: [{ label: "A′(x; y)", parts: XY, ans: [3, 1], pts: 1 }, { label: "C′(x; y)", parts: XY, ans: [4, 3], pts: 1 }] },
+    { obj: '9.1.4.8; 9.1.4.9', pts: 2, type: 'num',
+      text: '<i>M</i>(−3; 4) нүктесін алдымен <span class="vec">a</span>(2; −5) векторына параллель көшіріп, <i>M′</i> нүктесін алды. Содан кейін <i>M′</i> нүктесін <i>Ox</i> осіне қатысты симметриямен түрлендіріп, <i>M″</i> нүктесін алды. <i>M′</i> және <i>M″</i> нүктелерінің координаталарын табыңыз.',
+      fields: [{ label: "M′(x; y)", parts: XY, ans: [-1, -1], pts: 1 }, { label: "M″(x; y)", parts: XY, ans: [-1, 1], pts: 1 }] },
+    { obj: '9.1.4.9', pts: 1, type: 'mc',
+      text: '<i>B</i>(0; 4) нүктесін координаталар басы <i>O</i>-ны центр етіп, сағат тілі <b>бойынша</b> 90°-қа бұрғанда қандай нүкте шығады?',
+      svg: () => coordGrid({ min: -5, max: 5, cell: 24, points: [{ x: 0, y: 4, name: 'B', dx: 12, dy: -4 }] }),
+      options: ['(−4; 0)', '(0; −4)', '(4; 0)', '(4; 4)'], correct: 2 },
+    { obj: '9.1.4.10', pts: 2, type: 'num',
+      text: '(<i>x</i> + 1)² + (<i>y</i> − 3)² = 16 шеңбері <span class="vec">a</span>(4; −2) векторына параллель көшірілді. Шыққан шеңбердің центрінің координаталарын және радиусын табыңыз.',
+      fields: [{ label: 'Центрі (x; y)', parts: XY, ans: [3, 1], pts: 1 }, { label: 'Радиусы R', parts: ['R ='], ans: [4], pts: 1 }] },
+    { obj: '9.1.4.11', pts: 1, type: 'mc',
+      text: 'Центрі координаталар басында, коэффициенті <i>k</i> = 3 болатын гомотетия кезінде <i>A</i>(−2; 1) нүктесі қандай нүктеге өтеді?',
+      options: ['(−6; 3)', '(6; −3)', '(1; 4)', '(−5; 3)'], correct: 0 },
+    { obj: '9.1.4.11; 9.1.4.12', pts: 2, type: 'num',
+      text: 'а) Ұзындығы <i>AB</i> = 4 см кесінді <i>O</i> центрлі, <i>k</i> = −3 гомотетия кезінде <i>A′B′</i> кесіндісіне өтті. <i>A′B′</i> ұзындығын табыңыз.<br>ә) Периметрі 30 см үшбұрыш <i>k</i> = <span class="frac"><span>2</span><span>3</span></span> гомотетиямен түрлендірілді. Шыққан үшбұрыштың периметрін табыңыз.',
+      svg: () => figHomothety(-3),
+      fields: [{ label: "а) A′B′ (см)", parts: [''], ans: [12], pts: 1 }, { label: 'ә) Периметрі (см)', parts: [''], ans: [20], pts: 1 }] },
+    { obj: '9.1.4.13', pts: 1, type: 'num',
+      text: '△<i>ABC</i> ∼ △<i>DEF</i>, мұндағы <i>AB</i> = 10 см, <i>AC</i> = 15 см, <i>DE</i> = 4 см. <i>DF</i> қабырғасын табыңыз.',
+      svg: () => figSimilar({ s1: 170, s2: 75, n1: ['A', 'B', 'C'], n2: ['D', 'E', 'F'], l1: { AB: '10', AC: '15' }, l2: { AB: '4', AC: '?' } }),
+      fields: [{ label: 'DF (см)', parts: [''], ans: [6], pts: 1 }] },
+    { obj: '9.1.4.14', pts: 2, type: 'num',
+      text: '<i>ABC</i> үшбұрышында <i>DE</i> ∥ <i>AC</i>, <i>D</i> ∈ <i>AB</i>, <i>E</i> ∈ <i>BC</i>. <i>BD</i> = 6 см, <i>DA</i> = 3 см, <i>DE</i> = 8 см, <i>BE</i> = 4 см.<br>а) <i>AC</i> қабырғасын табыңыз; ә) <i>BC</i> қабырғасын табыңыз.',
+      svg: () => figParallel({ BD: 6, DA: 3, DE: 8, BE: 4 }),
+      fields: [{ label: 'а) AC (см)', parts: [''], ans: [12], pts: 1 }, { label: 'ә) BC (см)', parts: [''], ans: [6], pts: 1 }] },
+    { obj: '9.1.4.15', pts: 2, type: 'num',
+      text: '<i>ABC</i> тікбұрышты үшбұрышында ∠<i>C</i> = 90°, <i>CH</i> – гипотенузаға түсірілген биіктік. <i>AH</i> = 18 см, <i>HB</i> = 32 см.<br>а) <i>CH</i> биіктігін табыңыз; ә) <i>AC</i> катетін табыңыз.',
+      svg: () => figRight({ AH: 18, HB: 32 }),
+      fields: [{ label: 'а) CH (см)', parts: [''], ans: [24], pts: 1 }, { label: 'ә) AC (см)', parts: [''], ans: [30], pts: 1 }] },
+    { obj: '9.1.4.16', pts: 2, type: 'num',
+      text: '<i>ABC</i> үшбұрышында <i>AD</i> – биссектриса. <i>AB</i> = 10 см, <i>AC</i> = 15 см, <i>BC</i> = 20 см. <i>BD</i> және <i>DC</i> кесінділерін табыңыз.',
+      svg: () => figBisector({ ab: 10, ac: 15, AB: '10', AC: '15' }),
+      fields: [{ label: 'BD (см)', parts: [''], ans: [8], pts: 1 }, { label: 'DC (см)', parts: [''], ans: [12], pts: 1 }] },
+    { obj: '9.1.4.17', pts: 2, type: 'num',
+      text: 'а) △<i>ABC</i> ∼ △<i>A</i>₁<i>B</i>₁<i>C</i>₁, <i>AB</i> : <i>A</i>₁<i>B</i>₁ = 3 : 4, ал <i>S</i><sub>ABC</sub> = 27 см². △<i>A</i>₁<i>B</i>₁<i>C</i>₁ ауданын табыңыз.<br>ә) Екі ұқсас үшбұрыштың аудандары 16 см² және 36 см². Кіші үшбұрыштың периметрі 12 см. Үлкен үшбұрыштың периметрін табыңыз.',
+      fields: [{ label: 'а) S (см²)', parts: [''], ans: [48], pts: 1 }, { label: 'ә) P (см)', parts: [''], ans: [18], pts: 1 }] }
+  ]
+};
+
+
+/* ================== ШЕШУЛЕР МЕН ДЕСКРИПТОРЛАР ================== */
+const SOL = {
+  1: [
+    { ru: 'Какое из преобразований не является движением?',
+      sol: ['Қозғалыс – нүктелер арасындағы қашықтықты сақтайтын түрлендіру.', 'Параллель көшіру, бұру, осьтік симметрия – қозғалыстар.', '<i>k</i> = 2 гомотетия кез келген кесіндіні 2 есе ұлғайтады, яғни қашықтықты сақтамайды. Сондықтан ол қозғалыс емес.'],
+      ans: 'C) <i>k</i> = 2 болатын гомотетия',
+      desc: [['Қозғалыс болып табылмайтын түрлендіруді анықтайды', 1]] },
+    { ru: 'Найдите координаты A′ и C′ при симметрии относительно оси Ox.',
+      sol: ['<i>Ox</i> осіне қатысты симметрияда: (<i>x</i>; <i>y</i>) → (<i>x</i>; −<i>y</i>).', '<i>A</i>(1; 2) → <i>A′</i>(1; −2).', '<i>C</i>(2; 5) → <i>C′</i>(2; −5).'],
+      ans: '<i>A′</i>(1; −2), <i>C′</i>(2; −5)',
+      desc: [['<i>A′</i> нүктесінің координаталарын табады', 1], ['<i>C′</i> нүктесінің координаталарын табады', 1]] },
+    { ru: 'Параллельный перенос на вектор a(−3; 2), затем центральная симметрия относительно начала координат.',
+      sol: ['Параллель көшіру: (<i>x</i>; <i>y</i>) → (<i>x</i> + <i>a</i>₁; <i>y</i> + <i>a</i>₂).', '<i>M′</i>(4 + (−3); −1 + 2) = <i>M′</i>(1; 1).', 'Координаталар басына қатысты центрлік симметрия: (<i>x</i>; <i>y</i>) → (−<i>x</i>; −<i>y</i>).', '<i>M″</i>(−1; −1).'],
+      ans: '<i>M′</i>(1; 1), <i>M″</i>(−1; −1)',
+      desc: [['Параллель көшіру кезінде <i>M′</i> нүктесін табады', 1], ['Түрлендірулер композициясын орындап, <i>M″</i> нүктесін табады', 1]] },
+    { ru: 'Поворот точки A(3; 0) вокруг начала координат на 90° против часовой стрелки.',
+      sol: ['Сағат тіліне қарсы 90°-қа бұру: (<i>x</i>; <i>y</i>) → (−<i>y</i>; <i>x</i>).', '<i>A</i>(3; 0) → (0; 3).'],
+      ans: 'B) (0; 3)',
+      desc: [['Бұру кезінде нүктенің бейнесін анықтайды', 1]] },
+    { ru: 'Окружность (x − 2)² + (y + 1)² = 9 перенесена на вектор a(−3; 4). Найдите центр и радиус.',
+      sol: ['Берілген шеңбердің центрі <i>O</i>(2; −1), радиусы <i>R</i> = 3.', 'Центрдің бейнесі: <i>O′</i>(2 − 3; −1 + 4) = <i>O′</i>(−1; 3).', 'Параллель көшіру – қозғалыс, сондықтан радиус өзгермейді: <i>R</i> = 3.', 'Шыққан шеңбер: (<i>x</i> + 1)² + (<i>y</i> − 3)² = 9.'],
+      ans: 'Центрі (−1; 3), <i>R</i> = 3',
+      desc: [['Шеңбер центрінің бейнесін табады', 1], ['Радиустың сақталатынын қолданып, радиусты табады', 1]] },
+    { ru: 'Гомотетия с центром в начале координат, k = −2: образ точки A(1; 3).',
+      sol: ['Центрі <i>O</i>(0; 0) гомотетияда: (<i>x</i>; <i>y</i>) → (<i>kx</i>; <i>ky</i>).', '<i>A′</i>(−2·1; −2·3) = <i>A′</i>(−2; −6).'],
+      ans: 'C) (−2; −6)',
+      desc: [['Гомотетия анықтамасын қолданып, нүктенің бейнесін табады', 1]] },
+    { ru: 'а) AB = 5 см, k = 3: найдите A′B′; б) периметр 12 см, k = −1/2: найдите периметр образа.',
+      sol: ['Гомотетия кезінде кесінділер ұзындығы |<i>k</i>| есе өзгереді: <i>A′B′</i> = |<i>k</i>|·<i>AB</i>.', 'а) <i>A′B′</i> = 3 · 5 = 15 см.', 'ә) <i>P′</i> = |−<span class="frac"><span>1</span><span>2</span></span>| · 12 = 6 см.'],
+      ans: 'а) 15 см; ә) 6 см',
+      desc: [['Гомотетия кезіндегі кесінді бейнесінің ұзындығын табады', 1], ['Теріс коэффициентте |<i>k</i>| алып, периметрді табады', 1]] },
+    { ru: '△ABC ∼ △MNK, AB = 6, BC = 8, MN = 9. Найдите NK.',
+      sol: ['Ұқсас үшбұрыштардың сәйкес қабырғалары пропорционал: <span class="frac"><span>MN</span><span>AB</span></span> = <span class="frac"><span>NK</span><span>BC</span></span>.', 'Ұқсастық коэффициенті <i>k</i> = 9 : 6 = 1,5.', '<i>NK</i> = 8 · 1,5 = 12 см.'],
+      ans: '<i>NK</i> = 12 см',
+      desc: [['Ұқсастық коэффициентін тауып, белгісіз қабырғаны есептейді', 1]] },
+    { ru: 'DE ∥ AC, BD = 4, DA = 2, DE = 6, BE = 5. Найдите AC и BC.',
+      sol: ['<i>DE</i> ∥ <i>AC</i> болғандықтан △<i>DBE</i> ∼ △<i>ABC</i> (екі бұрышы бойынша: ∠<i>B</i> – ортақ, ∠<i>BDE</i> = ∠<i>BAC</i> – сәйкес бұрыштар).', '<i>BA</i> = 4 + 2 = 6 см, <i>k</i> = <span class="frac"><span>BD</span><span>BA</span></span> = <span class="frac"><span>4</span><span>6</span></span> = <span class="frac"><span>2</span><span>3</span></span>.', 'а) <i>AC</i> = <span class="frac"><span>DE</span><span>k</span></span> = 6 : <span class="frac"><span>2</span><span>3</span></span> = 9 см.', 'ә) <i>BC</i> = <span class="frac"><span>BE</span><span>k</span></span> = 5 : <span class="frac"><span>2</span><span>3</span></span> = 7,5 см.'],
+      ans: 'а) <i>AC</i> = 9 см; ә) <i>BC</i> = 7,5 см',
+      desc: [['Ұқсастық белгісін қолданып, <i>AC</i>-ны табады', 1], ['<i>BC</i>-ны табады', 1]] },
+    { ru: 'В прямоугольном треугольнике CH — высота, AH = 9, HB = 16. Найдите CH и AC.',
+      sol: ['Тікбұрышты үшбұрышта гипотенузаға түсірілген биіктік оны екі ұқсас үшбұрышқа бөледі: △<i>ACH</i> ∼ △<i>CBH</i> ∼ △<i>ABC</i>.', 'а) <i>CH</i>² = <i>AH</i> · <i>HB</i> = 9 · 16 = 144, <i>CH</i> = 12 см.', 'ә) <i>AB</i> = 9 + 16 = 25 см; <i>AC</i>² = <i>AH</i> · <i>AB</i> = 9 · 25 = 225, <i>AC</i> = 15 см.'],
+      ans: 'а) <i>CH</i> = 12 см; ә) <i>AC</i> = 15 см',
+      desc: [['Биіктікті пропорционал орта ретінде табады', 1], ['Катетті пропорционал орта ретінде табады', 1]] },
+    { ru: 'AD — биссектриса, AB = 12, AC = 8, BC = 15. Найдите BD и DC.',
+      sol: ['Биссектриса қасиеті: <span class="frac"><span>BD</span><span>DC</span></span> = <span class="frac"><span>AB</span><span>AC</span></span> = <span class="frac"><span>12</span><span>8</span></span> = <span class="frac"><span>3</span><span>2</span></span>.', '<i>BD</i> = 3<i>x</i>, <i>DC</i> = 2<i>x</i>; 5<i>x</i> = 15, <i>x</i> = 3.', '<i>BD</i> = 9 см, <i>DC</i> = 6 см.'],
+      ans: '<i>BD</i> = 9 см; <i>DC</i> = 6 см',
+      desc: [['Биссектриса қасиетін қолданып, <i>BD</i>-ны табады', 1], ['<i>DC</i>-ны табады', 1]] },
+    { ru: 'а) AB : A₁B₁ = 2 : 3, S = 20 см²; найдите S₁. б) Площади 25 и 49 см², меньший периметр 20 см; найдите больший.',
+      sol: ['Ұқсас фигуралар аудандарының қатынасы ұқсастық коэффициентінің квадратына тең: <span class="frac"><span>S₁</span><span>S</span></span> = <i>k</i>².', 'а) <i>k</i> = <span class="frac"><span>3</span><span>2</span></span>, <i>S</i>₁ = 20 · <span class="frac"><span>9</span><span>4</span></span> = 45 см².', 'ә) <i>k</i>² = <span class="frac"><span>49</span><span>25</span></span>, <i>k</i> = <span class="frac"><span>7</span><span>5</span></span>; периметрлер қатынасы <i>k</i>-ға тең: <i>P</i> = 20 · <span class="frac"><span>7</span><span>5</span></span> = 28 см.'],
+      ans: 'а) 45 см²; ә) 28 см',
+      desc: [['Аудандар қатынасы <i>k</i>²-қа тең екенін қолданып, ауданды табады', 1], ['Аудандар бойынша <i>k</i>-ны тауып, периметрді есептейді', 1]] }
+  ],
+  2: [
+    { ru: 'Укажите основное свойство движения.',
+      sol: ['Қозғалыс – нүктелер арасындағы қашықтықты сақтайтын түрлендіру.', 'Сондықтан қозғалыс кезінде кесінділер ұзындығы, бұрыштар сақталады, түзу түзуге өтеді.'],
+      ans: 'B) Нүктелер арасындағы қашықтықты сақтайды',
+      desc: [['Қозғалыстың негізгі қасиетін анықтайды', 1]] },
+    { ru: 'Найдите координаты A′ и C′ при симметрии относительно оси Oy.',
+      sol: ['<i>Oy</i> осіне қатысты симметрияда: (<i>x</i>; <i>y</i>) → (−<i>x</i>; <i>y</i>).', '<i>A</i>(−3; 1) → <i>A′</i>(3; 1).', '<i>C</i>(−4; 3) → <i>C′</i>(4; 3).'],
+      ans: '<i>A′</i>(3; 1), <i>C′</i>(4; 3)',
+      desc: [['<i>A′</i> нүктесінің координаталарын табады', 1], ['<i>C′</i> нүктесінің координаталарын табады', 1]] },
+    { ru: 'Параллельный перенос на вектор a(2; −5), затем симметрия относительно оси Ox.',
+      sol: ['Параллель көшіру: (<i>x</i>; <i>y</i>) → (<i>x</i> + <i>a</i>₁; <i>y</i> + <i>a</i>₂).', '<i>M′</i>(−3 + 2; 4 − 5) = <i>M′</i>(−1; −1).', '<i>Ox</i> осіне қатысты симметрия: (<i>x</i>; <i>y</i>) → (<i>x</i>; −<i>y</i>).', '<i>M″</i>(−1; 1).'],
+      ans: '<i>M′</i>(−1; −1), <i>M″</i>(−1; 1)',
+      desc: [['Параллель көшіру кезінде <i>M′</i> нүктесін табады', 1], ['Түрлендірулер композициясын орындап, <i>M″</i> нүктесін табады', 1]] },
+    { ru: 'Поворот точки B(0; 4) вокруг начала координат на 90° по часовой стрелке.',
+      sol: ['Сағат тілі бойынша 90°-қа бұру: (<i>x</i>; <i>y</i>) → (<i>y</i>; −<i>x</i>).', '<i>B</i>(0; 4) → (4; 0).'],
+      ans: 'C) (4; 0)',
+      desc: [['Бұру кезінде нүктенің бейнесін анықтайды', 1]] },
+    { ru: 'Окружность (x + 1)² + (y − 3)² = 16 перенесена на вектор a(4; −2). Найдите центр и радиус.',
+      sol: ['Берілген шеңбердің центрі <i>O</i>(−1; 3), радиусы <i>R</i> = 4.', 'Центрдің бейнесі: <i>O′</i>(−1 + 4; 3 − 2) = <i>O′</i>(3; 1).', 'Параллель көшіру – қозғалыс, сондықтан радиус өзгермейді: <i>R</i> = 4.', 'Шыққан шеңбер: (<i>x</i> − 3)² + (<i>y</i> − 1)² = 16.'],
+      ans: 'Центрі (3; 1), <i>R</i> = 4',
+      desc: [['Шеңбер центрінің бейнесін табады', 1], ['Радиустың сақталатынын қолданып, радиусты табады', 1]] },
+    { ru: 'Гомотетия с центром в начале координат, k = 3: образ точки A(−2; 1).',
+      sol: ['Центрі <i>O</i>(0; 0) гомотетияда: (<i>x</i>; <i>y</i>) → (<i>kx</i>; <i>ky</i>).', '<i>A′</i>(3·(−2); 3·1) = <i>A′</i>(−6; 3).'],
+      ans: 'A) (−6; 3)',
+      desc: [['Гомотетия анықтамасын қолданып, нүктенің бейнесін табады', 1]] },
+    { ru: 'а) AB = 4 см, k = −3: найдите A′B′; б) периметр 30 см, k = 2/3: найдите периметр образа.',
+      sol: ['Гомотетия кезінде кесінділер ұзындығы |<i>k</i>| есе өзгереді: <i>A′B′</i> = |<i>k</i>|·<i>AB</i>.', 'а) <i>A′B′</i> = |−3| · 4 = 12 см.', 'ә) <i>P′</i> = <span class="frac"><span>2</span><span>3</span></span> · 30 = 20 см.'],
+      ans: 'а) 12 см; ә) 20 см',
+      desc: [['Теріс коэффициентте |<i>k</i>| алып, кесінді ұзындығын табады', 1], ['Гомотетия кезіндегі периметрді табады', 1]] },
+    { ru: '△ABC ∼ △DEF, AB = 10, AC = 15, DE = 4. Найдите DF.',
+      sol: ['Ұқсас үшбұрыштардың сәйкес қабырғалары пропорционал: <span class="frac"><span>DE</span><span>AB</span></span> = <span class="frac"><span>DF</span><span>AC</span></span>.', 'Ұқсастық коэффициенті <i>k</i> = 4 : 10 = 0,4.', '<i>DF</i> = 15 · 0,4 = 6 см.'],
+      ans: '<i>DF</i> = 6 см',
+      desc: [['Ұқсастық коэффициентін тауып, белгісіз қабырғаны есептейді', 1]] },
+    { ru: 'DE ∥ AC, BD = 6, DA = 3, DE = 8, BE = 4. Найдите AC и BC.',
+      sol: ['<i>DE</i> ∥ <i>AC</i> болғандықтан △<i>DBE</i> ∼ △<i>ABC</i> (екі бұрышы бойынша: ∠<i>B</i> – ортақ, ∠<i>BDE</i> = ∠<i>BAC</i> – сәйкес бұрыштар).', '<i>BA</i> = 6 + 3 = 9 см, <i>k</i> = <span class="frac"><span>BD</span><span>BA</span></span> = <span class="frac"><span>6</span><span>9</span></span> = <span class="frac"><span>2</span><span>3</span></span>.', 'а) <i>AC</i> = 8 : <span class="frac"><span>2</span><span>3</span></span> = 12 см.', 'ә) <i>BC</i> = 4 : <span class="frac"><span>2</span><span>3</span></span> = 6 см.'],
+      ans: 'а) <i>AC</i> = 12 см; ә) <i>BC</i> = 6 см',
+      desc: [['Ұқсастық белгісін қолданып, <i>AC</i>-ны табады', 1], ['<i>BC</i>-ны табады', 1]] },
+    { ru: 'В прямоугольном треугольнике CH — высота, AH = 18, HB = 32. Найдите CH и AC.',
+      sol: ['Тікбұрышты үшбұрышта гипотенузаға түсірілген биіктік оны екі ұқсас үшбұрышқа бөледі: △<i>ACH</i> ∼ △<i>CBH</i> ∼ △<i>ABC</i>.', 'а) <i>CH</i>² = <i>AH</i> · <i>HB</i> = 18 · 32 = 576, <i>CH</i> = 24 см.', 'ә) <i>AB</i> = 18 + 32 = 50 см; <i>AC</i>² = <i>AH</i> · <i>AB</i> = 18 · 50 = 900, <i>AC</i> = 30 см.'],
+      ans: 'а) <i>CH</i> = 24 см; ә) <i>AC</i> = 30 см',
+      desc: [['Биіктікті пропорционал орта ретінде табады', 1], ['Катетті пропорционал орта ретінде табады', 1]] },
+    { ru: 'AD — биссектриса, AB = 10, AC = 15, BC = 20. Найдите BD и DC.',
+      sol: ['Биссектриса қасиеті: <span class="frac"><span>BD</span><span>DC</span></span> = <span class="frac"><span>AB</span><span>AC</span></span> = <span class="frac"><span>10</span><span>15</span></span> = <span class="frac"><span>2</span><span>3</span></span>.', '<i>BD</i> = 2<i>x</i>, <i>DC</i> = 3<i>x</i>; 5<i>x</i> = 20, <i>x</i> = 4.', '<i>BD</i> = 8 см, <i>DC</i> = 12 см.'],
+      ans: '<i>BD</i> = 8 см; <i>DC</i> = 12 см',
+      desc: [['Биссектриса қасиетін қолданып, <i>BD</i>-ны табады', 1], ['<i>DC</i>-ны табады', 1]] },
+    { ru: 'а) AB : A₁B₁ = 3 : 4, S = 27 см²; найдите S₁. б) Площади 16 и 36 см², меньший периметр 12 см; найдите больший.',
+      sol: ['Ұқсас фигуралар аудандарының қатынасы ұқсастық коэффициентінің квадратына тең: <span class="frac"><span>S₁</span><span>S</span></span> = <i>k</i>².', 'а) <i>k</i> = <span class="frac"><span>4</span><span>3</span></span>, <i>S</i>₁ = 27 · <span class="frac"><span>16</span><span>9</span></span> = 48 см².', 'ә) <i>k</i>² = <span class="frac"><span>36</span><span>16</span></span>, <i>k</i> = <span class="frac"><span>3</span><span>2</span></span>; периметрлер қатынасы <i>k</i>-ға тең: <i>P</i> = 12 · <span class="frac"><span>3</span><span>2</span></span> = 18 см.'],
+      ans: 'а) 48 см²; ә) 18 см',
+      desc: [['Аудандар қатынасы <i>k</i>²-қа тең екенін қолданып, ауданды табады', 1], ['Аудандар бойынша <i>k</i>-ны тауып, периметрді есептейді', 1]] }
+  ]
+};
+
+const LETTERS = ['A', 'B', 'C', 'D'];
+function plain(h) { return h.replace(/<[^>]+>/g, ''); }
+
+function renderVariant(v) {
+  const tasks = VARIANTS[v];
+  let h = `<div class="vtitle">${v}-нұсқа</div>`;
+  tasks.forEach((t, i) => {
+    const s = SOL[v][i];
+    h += `<div class="card task"><div class="qhead"><h3>${i + 1}-тапсырма</h3><span class="pts">${t.pts} балл · ${t.obj}</span></div>`;
+    h += `<div>${t.text}</div><div class="ru">${s.ru}</div>`;
+    if (t.svg) h += `<div class="figbox">${t.svg()}</div>`;
+    if (t.type === 'mc') h += '<div class="opts">' + t.options.map((o, k) => `<div class="opt ${k === t.correct ? 'ok' : ''}">${LETTERS[k]}) ${o}</div>`).join('') + '</div>';
+    h += `<div class="block"><div class="t">Шешуі</div><div class="sol">${s.sol.map(x => `<p>${x}</p>`).join('')}</div></div>`;
+    h += `<div class="block"><div class="t">Жауабы</div><div class="ans">${s.ans}</div></div>`;
+    h += `<div class="block"><div class="t">Дескрипторлар</div><table><tr><th>Дескриптор</th><th style="width:70px">Балл</th></tr>` +
+      s.desc.map(d => `<tr><td>${d[0]}</td><td class="c">${d[1]}</td></tr>`).join('') +
+      `<tr><th style="text-align:right">Барлығы:</th><th>${t.pts}</th></tr></table></div></div>`;
+  });
+  document.getElementById('v' + v).innerHTML = h;
+}
+
+function renderKey() {
+  let h = '<table><tr><th>№</th><th>Мақсат</th><th>1-нұсқа</th><th>2-нұсқа</th><th>Балл</th></tr>';
+  VARIANTS[1].forEach((t, i) => {
+    h += `<tr><td class="c">${i + 1}</td><td class="c">${t.obj}</td><td>${SOL[1][i].ans}</td><td>${SOL[2][i].ans}</td><td class="c">${t.pts}</td></tr>`;
+  });
+  h += '<tr><th colspan="4" style="text-align:right">Барлығы:</th><th>20</th></tr></table>';
+  document.getElementById('keyTable').innerHTML = h;
+}
+
+renderKey(); renderVariant(1); renderVariant(2);
+document.querySelectorAll('.tabs button[data-v]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tabs button[data-v]').forEach(x => x.classList.toggle('on', x === b));
+  document.getElementById('v1').style.display = b.dataset.v === '1' ? '' : 'none';
+  document.getElementById('v2').style.display = b.dataset.v === '2' ? '' : 'none';
+});
+</script>
+</body>
+</html>
